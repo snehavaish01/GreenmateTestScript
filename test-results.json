@@ -1,0 +1,792 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\laitkor\\playwrightproxy\\playwright_Scripts\\playwright.config.js",
+    "rootDir": "C:/Users/laitkor/playwrightproxy/playwright_Scripts",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/laitkor/playwrightproxy/playwright_Scripts/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/laitkor/playwrightproxy/playwright_Scripts",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/laitkor/playwrightproxy/playwright_Scripts/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/laitkor/playwrightproxy/playwright_Scripts",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/laitkor/playwrightproxy/playwright_Scripts/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/laitkor/playwrightproxy/playwright_Scripts",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/laitkor/playwrightproxy/playwright_Scripts/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Chrome",
+        "name": "Mobile Chrome",
+        "testDir": "C:/Users/laitkor/playwrightproxy/playwright_Scripts",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/laitkor/playwrightproxy/playwright_Scripts/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Safari",
+        "name": "Mobile Safari",
+        "testDir": "C:/Users/laitkor/playwrightproxy/playwright_Scripts",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/laitkor/playwrightproxy/playwright_Scripts/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "iPad",
+        "name": "iPad",
+        "testDir": "C:/Users/laitkor/playwrightproxy/playwright_Scripts",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.54.2",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "unified-flow-test.spec.js",
+      "file": "unified-flow-test.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Unified Platform Flow Testing - Complete User Journey",
+          "file": "unified-flow-test.spec.js",
+          "line": 3,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Greenmate Complete Flow",
+              "file": "unified-flow-test.spec.js",
+              "line": 82,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Complete Greenmate authentication and signup flow",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 34125,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "\n=== Starting Greenmate Flow ===\n"
+                            },
+                            {
+                              "text": "Greenmate Homepage loaded: https://sean.dealopia.com/\n"
+                            },
+                            {
+                              "text": "Greenmate platform accessed\n"
+                            },
+                            {
+                              "text": "\n--- Testing Greenmate Login ---\n"
+                            },
+                            {
+                              "text": "✓ Login form elements visible for greenmate\n"
+                            },
+                            {
+                              "text": "✓ Form validation working for greenmate\n"
+                            },
+                            {
+                              "text": "✓ Login attempted for greenmate with credentials\n"
+                            },
+                            {
+                              "text": "   Current URL: https://sean.dealopia.com/home\n"
+                            },
+                            {
+                              "text": "\n--- Testing Greenmate Forgot Password ---\n"
+                            },
+                            {
+                              "text": "⚠ Forgot password flow error for greenmate: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: /forgot password/i })\u001b[22m\n\n"
+                            },
+                            {
+                              "text": "\n=== Greenmate Flow Completed ===\n\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-08-07T10:58:31.520Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "c2d1709b880ea33a25ac-412aa2707f07b1312356",
+                  "file": "unified-flow-test.spec.js",
+                  "line": 84,
+                  "column": 7
+                },
+                {
+                  "title": "Greenmate - Login only",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 9888,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "✓ Login form elements visible for greenmate\n"
+                            },
+                            {
+                              "text": "✓ Form validation working for greenmate\n"
+                            },
+                            {
+                              "text": "✓ Login attempted for greenmate with credentials\n"
+                            },
+                            {
+                              "text": "   Current URL: https://sean.dealopia.com/home\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-08-07T10:59:06.103Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "c2d1709b880ea33a25ac-b19d12b957501aaddf2c",
+                  "file": "unified-flow-test.spec.js",
+                  "line": 114,
+                  "column": 7
+                },
+                {
+                  "title": "Greenmate - Forgot password only",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 9272,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "✓ Forgot password page accessed for greenmate\n"
+                            },
+                            {
+                              "text": "✓ Forgot password validation working for greenmate\n"
+                            },
+                            {
+                              "text": "✓ Forgot password submitted for greenmate\n"
+                            },
+                            {
+                              "text": "✓ Countdown timer visible for greenmate\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-08-07T10:59:16.002Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "c2d1709b880ea33a25ac-098a5dc52c5f06ed82ed",
+                  "file": "unified-flow-test.spec.js",
+                  "line": 118,
+                  "column": 7
+                }
+              ]
+            },
+            {
+              "title": "Yachts (Greenmate) Complete Flow",
+              "file": "unified-flow-test.spec.js",
+              "line": 82,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Complete Yachts (Greenmate) authentication and signup flow",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 39805,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "\n=== Starting Yachts (Greenmate) Flow ===\n"
+                            },
+                            {
+                              "text": "Yachts (Greenmate) Homepage loaded: https://sean.dealopia.com/\n"
+                            },
+                            {
+                              "text": "Yachts (Greenmate) platform accessed\n"
+                            },
+                            {
+                              "text": "\n--- Testing Yachts (Greenmate) Login ---\n"
+                            },
+                            {
+                              "text": "✓ Login form elements visible for yachts\n"
+                            },
+                            {
+                              "text": "✓ Form validation working for yachts\n"
+                            },
+                            {
+                              "text": "✓ Login attempted for yachts with credentials\n"
+                            },
+                            {
+                              "text": "   Current URL: https://sean.dealopia.com/home\n"
+                            },
+                            {
+                              "text": "\n--- Testing Yachts (Greenmate) Forgot Password ---\n"
+                            },
+                            {
+                              "text": "⚠ Forgot password flow error for yachts: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: /forgot password/i })\u001b[22m\n\n"
+                            },
+                            {
+                              "text": "\n--- Testing Yachts (Greenmate) Signup ---\n"
+                            },
+                            {
+                              "text": "✓ Yacht signup page accessed\n"
+                            },
+                            {
+                              "text": "✓ Yacht signup Step 1 completed\n"
+                            },
+                            {
+                              "text": "✓ Yacht signup Step 2 completed\n"
+                            },
+                            {
+                              "text": "✓ Yacht signup Step 3 completed\n"
+                            },
+                            {
+                              "text": "\n=== Yachts (Greenmate) Flow Completed ===\n\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-08-07T10:59:25.286Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "c2d1709b880ea33a25ac-96c0709aab1de93323b5",
+                  "file": "unified-flow-test.spec.js",
+                  "line": 84,
+                  "column": 7
+                },
+                {
+                  "title": "Yachts (Greenmate) - Login only",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 9477,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "✓ Login form elements visible for yachts\n"
+                            },
+                            {
+                              "text": "✓ Form validation working for yachts\n"
+                            },
+                            {
+                              "text": "✓ Login attempted for yachts with credentials\n"
+                            },
+                            {
+                              "text": "   Current URL: https://sean.dealopia.com/home\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-08-07T11:00:05.118Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "c2d1709b880ea33a25ac-b6c143e1cd9d6be36578",
+                  "file": "unified-flow-test.spec.js",
+                  "line": 114,
+                  "column": 7
+                },
+                {
+                  "title": "Yachts (Greenmate) - Forgot password only",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 9066,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "✓ Forgot password page accessed for yachts\n"
+                            },
+                            {
+                              "text": "✓ Forgot password validation working for yachts\n"
+                            },
+                            {
+                              "text": "✓ Forgot password submitted for yachts\n"
+                            },
+                            {
+                              "text": "✓ Countdown timer visible for yachts\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-08-07T11:00:14.607Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "c2d1709b880ea33a25ac-ff97537a9aa5ca001b49",
+                  "file": "unified-flow-test.spec.js",
+                  "line": 118,
+                  "column": 7
+                },
+                {
+                  "title": "Yachts (Greenmate) - Signup only",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 9989,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "✓ Yacht signup page accessed\n"
+                            },
+                            {
+                              "text": "✓ Yacht signup Step 1 completed\n"
+                            },
+                            {
+                              "text": "✓ Yacht signup Step 2 completed\n"
+                            },
+                            {
+                              "text": "✓ Yacht signup Step 3 completed\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-08-07T11:00:23.688Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "c2d1709b880ea33a25ac-bd575d2680747702ddea",
+                  "file": "unified-flow-test.spec.js",
+                  "line": 123,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "Fuel Supplier (Greenmate) Complete Flow",
+              "file": "unified-flow-test.spec.js",
+              "line": 82,
+              "column": 10,
+              "specs": [
+                {
+                  "title": "Complete Fuel Supplier (Greenmate) authentication and signup flow",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 41944,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "\n=== Starting Fuel Supplier (Greenmate) Flow ===\n"
+                            },
+                            {
+                              "text": "Fuel Supplier (Greenmate) Homepage loaded: https://sean.dealopia.com/\n"
+                            },
+                            {
+                              "text": "Fuel Supplier (Greenmate) platform accessed\n"
+                            },
+                            {
+                              "text": "\n--- Testing Fuel Supplier (Greenmate) Login ---\n"
+                            },
+                            {
+                              "text": "✓ Login form elements visible for fuel_supplier\n"
+                            },
+                            {
+                              "text": "✓ Form validation working for fuel_supplier\n"
+                            },
+                            {
+                              "text": "✓ Login attempted for fuel_supplier with credentials\n"
+                            },
+                            {
+                              "text": "   Current URL: https://sean.dealopia.com/supplier\n"
+                            },
+                            {
+                              "text": "\n--- Testing Fuel Supplier (Greenmate) Forgot Password ---\n"
+                            },
+                            {
+                              "text": "⚠ Forgot password flow error for fuel_supplier: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: /forgot password/i })\u001b[22m\n\n"
+                            },
+                            {
+                              "text": "\n--- Testing Fuel Supplier (Greenmate) Signup ---\n"
+                            },
+                            {
+                              "text": "✓ Fuel supplier signup page accessed\n"
+                            },
+                            {
+                              "text": "✓ Fuel supplier signup form filled\n"
+                            },
+                            {
+                              "text": "✓ Fuel supplier signup submitted\n"
+                            },
+                            {
+                              "text": "\n=== Fuel Supplier (Greenmate) Flow Completed ===\n\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-08-07T11:00:33.684Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "c2d1709b880ea33a25ac-225ddf03613dc04d02bb",
+                  "file": "unified-flow-test.spec.js",
+                  "line": 84,
+                  "column": 7
+                },
+                {
+                  "title": "Fuel Supplier (Greenmate) - Login only",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 10457,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "✓ Login form elements visible for fuel_supplier\n"
+                            },
+                            {
+                              "text": "✓ Form validation working for fuel_supplier\n"
+                            },
+                            {
+                              "text": "✓ Login attempted for fuel_supplier with credentials\n"
+                            },
+                            {
+                              "text": "   Current URL: https://sean.dealopia.com/supplier\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-08-07T11:01:15.638Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "c2d1709b880ea33a25ac-2e844196eed5f5924919",
+                  "file": "unified-flow-test.spec.js",
+                  "line": 114,
+                  "column": 7
+                },
+                {
+                  "title": "Fuel Supplier (Greenmate) - Forgot password only",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "interrupted",
+                          "duration": 6717,
+                          "errors": [],
+                          "stdout": [
+                            {
+                              "text": "✓ Forgot password page accessed for fuel_supplier\n"
+                            },
+                            {
+                              "text": "✓ Forgot password validation working for fuel_supplier\n"
+                            },
+                            {
+                              "text": "⚠ Forgot password flow error for fuel_supplier: page.waitForTimeout: Target page, context or browser has been closed\n"
+                            }
+                          ],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-08-07T11:01:26.106Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\laitkor\\playwrightproxy\\playwright_Scripts\\test-results\\unified-flow-test-Unified--260b6-mate---Forgot-password-only-chromium\\test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\laitkor\\playwrightproxy\\playwright_Scripts\\test-results\\unified-flow-test-Unified--260b6-mate---Forgot-password-only-chromium\\video.webm"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "C:\\Users\\laitkor\\playwrightproxy\\playwright_Scripts\\test-results\\unified-flow-test-Unified--260b6-mate---Forgot-password-only-chromium\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "skipped"
+                    }
+                  ],
+                  "id": "c2d1709b880ea33a25ac-3046db3c7321300cb11f",
+                  "file": "unified-flow-test.spec.js",
+                  "line": 118,
+                  "column": 7
+                },
+                {
+                  "title": "Fuel Supplier (Greenmate) - Signup only",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 60000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [],
+                      "status": "skipped"
+                    }
+                  ],
+                  "id": "c2d1709b880ea33a25ac-65bec1070415167b2b4a",
+                  "file": "unified-flow-test.spec.js",
+                  "line": 123,
+                  "column": 9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-08-07T10:58:30.135Z",
+    "duration": 183852.82200000001,
+    "expected": 9,
+    "skipped": 2,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
